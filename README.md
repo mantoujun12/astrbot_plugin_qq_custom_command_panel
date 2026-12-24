@@ -1,3 +1,14 @@
+> [!WARNING]
+> **本仓库已停止维护并归档（Archived）。**
+>
+> 本插件此前已合并进 [astrbot_plugin_qqbot_tools](https://github.com/mantoujun12/astrbot_plugin_qqbot_tools)，现一并归档。QQ 开放平台现已支持在官方管理后台网页端直接编辑机器人的指令面板与自定义菜单，无需再通过 AstrBot 插件写入。请前往 [QQ 开放平台](https://q.qq.com/) 登录你的机器人，在后台功能配置中直接管理。
+>
+> 给仍在使用本插件的用户：
+>
+> 1. **请先在 AstrBot 中停用并卸载本插件**，再去 QQ 后台网页修改。否则插件自动同步会用本地保存的旧配置覆盖你在网页端的修改。
+> 2. 已同步到 QQ 的内容保存在 QQ 服务器上，卸载插件不会将其清除；如需调整或清空，请直接在 QQ 开放平台后台操作。
+> 3. 卸载后如不再需要保留配置，请清理 AstrBot 中本插件的配置数据与 `data/plugin_data/` 下对应的数据目录（其中可能保存了 AppID 与 ClientSecret）。
+
 <div align="center">
 
 <img src="https://socialify.git.ci/mantoujun12/astrbot_plugin_qq_custom_command_panel/image?description=1&language=1&name=1&pattern=Circuit+Board&theme=Auto" alt="astrbot_plugin_qq_custom_command_panel" width="640" height="320" />
